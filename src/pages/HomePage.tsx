@@ -34,13 +34,14 @@ export function HomePage() {
         id="portfolio"
         collection="home"
         variant="white"
+        layout="grid"
         eyebrow="Book showcase"
         title={
           <>
             Covers that make readers <Accent>pick them up</Accent>
           </>
         }
-        intro="A collection of children’s book covers grouped by subject, audience and format. More covers, with sample illustrations and character work, are on our portfolio page."
+        intro="A selection of children’s book covers across subjects, audiences and formats. More covers, with sample illustrations and character work, are on our portfolio page."
       />
       <ExploreServices />
       <StylesGallery />

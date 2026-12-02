@@ -5,8 +5,9 @@
  * The folder holds 60 files: 58 unique covers once a byte-identical copy and a
  * resized duplicate are removed. "The Owner & the Wife", an adult novel, is
  * left out, as are three adult titles removed from Home (a parenting guide and two
- * adult language-learning readers), so 54 books are listed: 30 on Portfolio and
- * 24 on Home, none on both.
+ * adult language-learning readers), so 54 books are listed: 43 on Portfolio and
+ * 11 on Home, none on both. Portfolio groups its books by category; Home shows
+ * its books as one continuous grid, in the category order below.
  * Titles are copied from the covers; descriptions only describe what each cover
  * shows or states, with English glosses for non-English titles.
  */
@@ -76,10 +77,10 @@ export type Book = {
   height: number
 }
 
-/** Category order on each page. */
+/** Category order on each page (Home shows no category headings, only this order). */
 export const collectionCategories: Record<BookCollection, BookCategory[]> = {
-  portfolio: ['classics', 'animals', 'faith', 'older', 'humor', 'learning', 'activity', 'languages'],
-  home: ['confidence', 'values', 'classics', 'older', 'curious', 'learning', 'activity'],
+  portfolio: ['classics', 'confidence', 'values', 'animals', 'faith', 'older', 'humor', 'learning', 'curious', 'activity', 'languages'],
+  home: ['confidence', 'values', 'classics', 'older', 'learning', 'activity'],
 }
 
 export const books: Book[] = [
@@ -126,6 +127,76 @@ export const books: Book[] = [
       'The Italian title means “mixed-up fables.” Little Red Riding Hood reads a book at the center of a crowd of familiar faces: the wolf, a horned queen, a grandmother and two little pigs.',
     cover: 'Little Red Riding Hood reading among the wolf, a horned queen, a grandmother and two pigs',
     width: 365,
+    height: 522,
+  },
+
+  // Portfolio: Confidence & Inspiration
+  {
+    slug: 'naciste-para-brillar',
+    title: 'Naciste para brillar',
+    category: 'confidence',
+    collection: 'portfolio',
+    description:
+      '“You Were Born to Shine.” A delicately drawn red-haired girl with closed eyes and flowers in her hair rests against a white background dusted with sparkles.',
+    cover: 'a red-haired girl with closed eyes and flowers in her hair',
+    width: 296,
+    height: 445,
+  },
+  {
+    slug: 'eres-un-chico-fantastico',
+    title: 'Eres un chico fantástico',
+    category: 'confidence',
+    collection: 'portfolio',
+    description:
+      '“You’re a Fantastic Boy.” A boy with a backpack sits on a cloud at dusk and gazes upward, beneath glowing white and gold lettering.',
+    cover: 'a boy with a backpack sitting on a cloud at dusk',
+    width: 319,
+    height: 445,
+  },
+  {
+    slug: 'eres-una-chica-maravillosa',
+    title: 'Eres una chica maravillosa',
+    category: 'confidence',
+    collection: 'portfolio',
+    description:
+      '“You’re a Wonderful Girl.” A companion to Eres un chico fantástico, by the same named author and in the same style: a girl in a pink hoodie sits among sunset clouds, chin resting on her knees.',
+    cover: 'a girl in a pink hoodie sitting among sunset clouds',
+    width: 319,
+    height: 445,
+  },
+  {
+    slug: 'tienes-9-anos-y-eres-maravillosa',
+    title: 'Tienes 9 años y eres maravillosa',
+    category: 'confidence',
+    collection: 'portfolio',
+    description:
+      '“You’re 9 and You’re Wonderful.” A girl in overalls looks up at a trail of sparkles in a purple night sky, with a large, rounded 9 leading the title.',
+    cover: 'a girl in overalls looking up at a trail of sparkles in a purple sky',
+    width: 348,
+    height: 522,
+  },
+  {
+    slug: 'tu-puedes',
+    title: 'Tú puedes',
+    category: 'confidence',
+    collection: 'portfolio',
+    description:
+      '“You Can: Stories to Overcome Your Fears.” Two children in hoodies look up at a starry sky, and a badge notes that activities and challenges are included.',
+    cover: 'two children in hoodies looking up at a starry sky',
+    width: 297,
+    height: 445,
+  },
+
+  // Portfolio: Values & Life Skills
+  {
+    slug: 'paciencia',
+    title: 'Paciencia',
+    category: 'values',
+    collection: 'portfolio',
+    description:
+      '“Patience: Listen, Wait, Think.” A grinning lion with folded arms stands beside a shy hippo in a jungle clearing, painted in warm, saturated color.',
+    cover: 'a smiling lion with folded arms beside a shy hippo in a jungle',
+    width: 404,
     height: 522,
   },
 
@@ -255,6 +326,17 @@ export const books: Book[] = [
     width: 296,
     height: 445,
   },
+  {
+    slug: 'el-ladron-de-mis-recuerdos',
+    title: 'El ladrón de mis recuerdos',
+    category: 'older',
+    collection: 'portfolio',
+    description:
+      '“The Thief of My Memories.” A smiling boy, painted in flat, gouache-like strokes, is framed by red flowers, daisies and white doves against a dark sky with a pale moon.',
+    cover: 'a smiling boy framed by red flowers, daisies and white doves',
+    width: 297,
+    height: 445,
+  },
 
   // Portfolio: Humor & Holidays
   {
@@ -337,6 +419,52 @@ export const books: Book[] = [
     height: 342,
   },
 
+  // Portfolio: Curious Minds
+  {
+    slug: '100000-whys',
+    title: '100,000 Whys',
+    category: 'curious',
+    collection: 'portfolio',
+    description:
+      'A full-color illustrated encyclopedia for ages 6 to 13. Children marvel at an open book as a dinosaur, a rocket, an astronaut, a volcano and a parrot spill out around them.',
+    cover: 'children marveling at an open book surrounded by a dinosaur, rocket, astronaut and parrot',
+    width: 335,
+    height: 445,
+  },
+  {
+    slug: '100000-whys-for-teens',
+    title: '100,000 Whys for Teens: The Big Journey',
+    category: 'curious',
+    collection: 'portfolio',
+    description:
+      'The teen follow-up on a deep navy cover. Doodled icons for confidence, money, cooking and digital life circle a bold yellow and white title.',
+    cover: 'doodled icons for money, cooking, sport and technology around a bold title',
+    width: 342,
+    height: 442,
+  },
+  {
+    slug: 'le-livre-des-enfants-curieux',
+    title: 'Le livre des enfants curieux',
+    category: 'curious',
+    collection: 'portfolio',
+    description:
+      'A French encyclopedia covering dinosaurs, science and more. Labeled pictures of a rocket, Earth, the sun, a T. rex, an elephant, a heart and the Eiffel Tower surround the title.',
+    cover: 'labeled pictures of a rocket, Earth, the sun, a T. rex, an elephant and the Eiffel Tower',
+    width: 342,
+    height: 442,
+  },
+  {
+    slug: 'captivating-stories-for-curious-kids',
+    title: 'Captivating Stories for Curious Kids',
+    category: 'curious',
+    collection: 'portfolio',
+    description:
+      'A caricature of a wild-haired scientist reads an open book while people, animals and inventions swirl out of its pages into a starry sky.',
+    cover: 'a caricature of a wild-haired scientist reading a book as figures swirl out of it',
+    width: 298,
+    height: 445,
+  },
+
   // Portfolio: Activity & Coloring
   {
     slug: 'activites-et-jeux-educatifs-maternelle',
@@ -381,6 +509,28 @@ export const books: Book[] = [
     cover: 'neon cartoon shark, waffle and coffee cup characters on a black background',
     width: 342,
     height: 442,
+  },
+  {
+    slug: 'mon-cahier-d-activites',
+    title: 'Mon cahier d’activités',
+    category: 'activity',
+    collection: 'portfolio',
+    description:
+      '“My Activity Book,” 110 pages for ages 3 and up. A boy in an oversized blue cap, sketched in soft pencil and watercolor, points to color-coded labels for writing, coloring, drawing and thinking.',
+    cover: 'a boy in a big blue cap pointing at labels for writing, coloring, drawing and thinking',
+    width: 342,
+    height: 443,
+  },
+  {
+    slug: 'brainrot-coloring-book',
+    title: 'Brainrot Coloring Book',
+    category: 'activity',
+    collection: 'portfolio',
+    description:
+      'Unlike the neon Viral Meme Edition, this cover uses surreal painted panels: a shark in sneakers, a crocodile fused with a plane, a tree with an elephant’s head and a cat inside a watermelon.',
+    cover: 'surreal painted panels of a shark in sneakers, a crocodile plane and a watermelon cat',
+    width: 322,
+    height: 445,
   },
 
   // Portfolio: Languages & Bilingual
@@ -431,61 +581,6 @@ export const books: Book[] = [
 
   // Home: Confidence & Inspiration
   {
-    slug: 'naciste-para-brillar',
-    title: 'Naciste para brillar',
-    category: 'confidence',
-    collection: 'home',
-    description:
-      '“You Were Born to Shine.” A delicately drawn red-haired girl with closed eyes and flowers in her hair rests against a white background dusted with sparkles.',
-    cover: 'a red-haired girl with closed eyes and flowers in her hair',
-    width: 296,
-    height: 445,
-  },
-  {
-    slug: 'eres-un-chico-fantastico',
-    title: 'Eres un chico fantástico',
-    category: 'confidence',
-    collection: 'home',
-    description:
-      '“You’re a Fantastic Boy.” A boy with a backpack sits on a cloud at dusk and gazes upward, beneath glowing white and gold lettering.',
-    cover: 'a boy with a backpack sitting on a cloud at dusk',
-    width: 319,
-    height: 445,
-  },
-  {
-    slug: 'eres-una-chica-maravillosa',
-    title: 'Eres una chica maravillosa',
-    category: 'confidence',
-    collection: 'home',
-    description:
-      '“You’re a Wonderful Girl.” A companion to Eres un chico fantástico, by the same named author and in the same style: a girl in a pink hoodie sits among sunset clouds, chin resting on her knees.',
-    cover: 'a girl in a pink hoodie sitting among sunset clouds',
-    width: 319,
-    height: 445,
-  },
-  {
-    slug: 'tienes-9-anos-y-eres-maravillosa',
-    title: 'Tienes 9 años y eres maravillosa',
-    category: 'confidence',
-    collection: 'home',
-    description:
-      '“You’re 9 and You’re Wonderful.” A girl in overalls looks up at a trail of sparkles in a purple night sky, with a large, rounded 9 leading the title.',
-    cover: 'a girl in overalls looking up at a trail of sparkles in a purple sky',
-    width: 348,
-    height: 522,
-  },
-  {
-    slug: 'tu-puedes',
-    title: 'Tú puedes',
-    category: 'confidence',
-    collection: 'home',
-    description:
-      '“You Can: Stories to Overcome Your Fears.” Two children in hoodies look up at a starry sky, and a badge notes that activities and challenges are included.',
-    cover: 'two children in hoodies looking up at a starry sky',
-    width: 297,
-    height: 445,
-  },
-  {
     slug: 'tom-veut-etre-messi',
     title: 'Tom veut être Messi',
     category: 'confidence',
@@ -519,17 +614,6 @@ export const books: Book[] = [
     cover: 'yellow and red speech bubbles with the words oui and non, beside a koala',
     width: 342,
     height: 342,
-  },
-  {
-    slug: 'paciencia',
-    title: 'Paciencia',
-    category: 'values',
-    collection: 'home',
-    description:
-      '“Patience: Listen, Wait, Think.” A grinning lion with folded arms stands beside a shy hippo in a jungle clearing, painted in warm, saturated color.',
-    cover: 'a smiling lion with folded arms beside a shy hippo in a jungle',
-    width: 404,
-    height: 522,
   },
 
   // Home: Classics & Fairy Tales
@@ -569,17 +653,6 @@ export const books: Book[] = [
 
   // Home: Stories for Older Readers
   {
-    slug: 'el-ladron-de-mis-recuerdos',
-    title: 'El ladrón de mis recuerdos',
-    category: 'older',
-    collection: 'home',
-    description:
-      '“The Thief of My Memories.” A smiling boy, painted in flat, gouache-like strokes, is framed by red flowers, daisies and white doves against a dark sky with a pale moon.',
-    cover: 'a smiling boy framed by red flowers, daisies and white doves',
-    width: 297,
-    height: 445,
-  },
-  {
     slug: 'la-magia-del-futbol',
     title: 'La magia del fútbol',
     category: 'older',
@@ -599,52 +672,6 @@ export const books: Book[] = [
       'A Spanish edition of De Amicis’s classic school story. A boy writes at an old wooden desk in an empty classroom, lit by warm light from tall windows.',
     cover: 'a boy writing at a wooden school desk in a sunlit classroom',
     width: 335,
-    height: 445,
-  },
-
-  // Home: Curious Minds
-  {
-    slug: '100000-whys',
-    title: '100,000 Whys',
-    category: 'curious',
-    collection: 'home',
-    description:
-      'A full-color illustrated encyclopedia for ages 6 to 13. Children marvel at an open book as a dinosaur, a rocket, an astronaut, a volcano and a parrot spill out around them.',
-    cover: 'children marveling at an open book surrounded by a dinosaur, rocket, astronaut and parrot',
-    width: 335,
-    height: 445,
-  },
-  {
-    slug: '100000-whys-for-teens',
-    title: '100,000 Whys for Teens: The Big Journey',
-    category: 'curious',
-    collection: 'home',
-    description:
-      'The teen follow-up on a deep navy cover. Doodled icons for confidence, money, cooking and digital life circle a bold yellow and white title.',
-    cover: 'doodled icons for money, cooking, sport and technology around a bold title',
-    width: 342,
-    height: 442,
-  },
-  {
-    slug: 'le-livre-des-enfants-curieux',
-    title: 'Le livre des enfants curieux',
-    category: 'curious',
-    collection: 'home',
-    description:
-      'A French encyclopedia covering dinosaurs, science and more. Labeled pictures of a rocket, Earth, the sun, a T. rex, an elephant, a heart and the Eiffel Tower surround the title.',
-    cover: 'labeled pictures of a rocket, Earth, the sun, a T. rex, an elephant and the Eiffel Tower',
-    width: 342,
-    height: 442,
-  },
-  {
-    slug: 'captivating-stories-for-curious-kids',
-    title: 'Captivating Stories for Curious Kids',
-    category: 'curious',
-    collection: 'home',
-    description:
-      'A caricature of a wild-haired scientist reads an open book while people, animals and inventions swirl out of its pages into a starry sky.',
-    cover: 'a caricature of a wild-haired scientist reading a book as figures swirl out of it',
-    width: 298,
     height: 445,
   },
 
@@ -674,17 +701,6 @@ export const books: Book[] = [
 
   // Home: Activity & Coloring
   {
-    slug: 'mon-cahier-d-activites',
-    title: 'Mon cahier d’activités',
-    category: 'activity',
-    collection: 'home',
-    description:
-      '“My Activity Book,” 110 pages for ages 3 and up. A boy in an oversized blue cap, sketched in soft pencil and watercolor, points to color-coded labels for writing, coloring, drawing and thinking.',
-    cover: 'a boy in a big blue cap pointing at labels for writing, coloring, drawing and thinking',
-    width: 342,
-    height: 443,
-  },
-  {
     slug: 'mi-primer-libro-de-colorear',
     title: 'Mi primer libro de colorear',
     category: 'activity',
@@ -694,17 +710,6 @@ export const books: Book[] = [
     cover: 'a teddy bear, toy train and striped zebra drawn in thick outlines',
     width: 342,
     height: 342,
-  },
-  {
-    slug: 'brainrot-coloring-book',
-    title: 'Brainrot Coloring Book',
-    category: 'activity',
-    collection: 'home',
-    description:
-      'Unlike the neon Viral Meme Edition, this cover uses surreal painted panels: a shark in sneakers, a crocodile fused with a plane, a tree with an elephant’s head and a cat inside a watermelon.',
-    cover: 'surreal painted panels of a shark in sneakers, a crocodile plane and a watermelon cat',
-    width: 322,
-    height: 445,
   },
 ]
 

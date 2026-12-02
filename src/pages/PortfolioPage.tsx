@@ -32,7 +32,7 @@ export function PortfolioPage() {
             Children&rsquo;s books, <Accent>shelf by shelf</Accent>
           </>
         }
-        intro="Thirty covers grouped by subject, audience and format, from classic tales and animal stories to phonics workbooks and bilingual picture dictionaries."
+        intro="Forty-three covers grouped by subject, audience and format, from classic tales and confidence-building stories to curious-minds encyclopedias, phonics workbooks and bilingual picture dictionaries."
       />
       <PortfolioCta />
     </>
